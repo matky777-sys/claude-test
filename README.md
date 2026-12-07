@@ -13,6 +13,7 @@ bot/
   wiedza/
     socjotechnika.md        ← karty technik wpływu (gdzie w rolce, jak, granica etyczna)
     wzorce-rolek.md         ← schematy rolek (uzupełniane po analizie)
+  przyklady/                ← przykładowe scenariusze wygenerowane przez bota
 narzedzia/
   analizuj_rolke.py         ← rozbiór rolki: cięcia, tempo, klatki, transkrypcja
 ```
@@ -21,7 +22,7 @@ narzedzia/
 
 | Etap | Status |
 |---|---|
-| Wiedza z „Socjotechniki” → karty technik | ✅ |
+| Wiedza z „Socjotechniki” → 81 kart technik (rozdz. 2, 3, 5, 6) | ✅ |
 | Narzędzie do rozbioru rolek | ✅ (przetestowane) |
 | Pobranie rolek Pietrzyka i Persony | ⏳ czeka na pliki wideo |
 | Analiza rolek → `wzorce-rolek.md` | ⏳ |
