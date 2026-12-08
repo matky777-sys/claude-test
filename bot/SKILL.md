@@ -80,7 +80,7 @@ Sprawdź: twarde zasady CTC, zgodność z `teraz` / `wstrzymane`, hook, intrygę
 Klient: <nazwa jak w Centrum>
 Data: <RRRR-MM-DD>
 Plik scenariusza: <nazwa pliku>
-Ocena: <0-10>
+Ocena: <0-10, może być dziesiętna>
 Zgodność z "teraz": <tak|nie> (<dlaczego, jedno zdanie>)
 Do poprawy:
 - <punkt 1>
@@ -102,6 +102,13 @@ Do poprawy:
 ```
 
 Ocena ogólna nie może być wyższa niż 4, jeśli scenariusz łamie twardą zasadę CTC albo jest niezgodny z „teraz”.
+
+Jak Centrum czyta ten plik (trzymaj się tego co do znaku):
+- Klienta wyznacza **folder** `klienci/<folder klienta>/scenariusze/`, a linia „Klient:” służy tylko do kontroli. Zapisuj do folderu właściwego klienta.
+- Nazwa pliku musi zawierać `-analiza-`. Nagłówek musi zmieścić się w pierwszych 60 liniach, przed pierwszą linią zaczynającą się od `## `.
+- Bez linii „Ocena:” i „Zgodność z "teraz":” analiza jest pomijana. Ocena w skali 0–10, może być dziesiętna (6,5 albo 6.5).
+- „Plik scenariusza:” to **dokładna** nazwa pliku. Nowsza analiza tego samego pliku zastępuje starszą: po poprawce scenariusza zrób nową analizę.
+- „nie” w zgodności (z powodem w nawiasie) albo ocena poniżej 6 trafia do „Czeka”. Pierwszy punkt „Do poprawy” jest pokazywany jako powód, więc wpisuj go jako najważniejszy.
 
 ## Granice etyczne (zawsze)
 
