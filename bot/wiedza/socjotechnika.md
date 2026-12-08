@@ -3,6 +3,10 @@
 Źródło: Ch. Hadnagy, *Socjotechnika. Sztuka zdobywania władzy nad umysłami* (wyd. polskie), rozdziały 2, 3, 5 i 6.
 Opracowanie własnymi słowami, przełożone na pisanie krótkich wideo. Każda karta ma pole **Granica etyczna**, które jest dla bota wiążące.
 
+> **Pierwszeństwo:** przykładowe zdania w kartach ilustrują mechanizm. Pisząc dla klientów CTC, zawsze stosuj twarde
+> zasady z `SKILL.md` i karty klienta (m.in. zero hashtagów, zero CTA „napisz w komentarzu” bez zgody w karcie,
+> bez ozdobnych myślników). Przykład z komentarzem zamieniaj na wiadomość prywatną, zapis albo udostępnienie.
+
 ## Jak bot korzysta z tego pliku
 
 1. **Przed pisaniem:** „Model komunikacji dla rolki” (Część I) i „Pięć podstaw wpływu — checklista” (Część II).

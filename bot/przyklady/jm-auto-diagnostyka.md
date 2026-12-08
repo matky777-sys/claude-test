@@ -1,44 +1,39 @@
-# Przykład działania bota — JM Auto (mechanik)
+# Przykład działania bota: JM Auto (mechanik)
 
 **Brief:** Kuba, mechanik (JM Auto). Widz: kierowca 30–50 lat, auto 8–15 lat, boi się, że warsztat go „naciągnie”.
-Cel: leady — wiadomość DM. Nagrywa Kuba w warsztacie, jest B-roll z kanału i komputera diagnostycznego.
+Cel: leady przez wiadomość prywatną. Nagrywa Kuba w warsztacie, jest B-roll z kanału i komputera diagnostycznego.
 
-> Schemat: szkielet roboczy (analiza rolek Pietrzyka/Persony jeszcze nie zrobiona).
-> Liczby w nawiasach `[…]` uzupełnia klient — bot ich nie wymyśla.
+> Przykład demonstracyjny, zrobiony bez karty klienta z Centrum. Przed użyciem sprawdź `teraz` i `wstrzymane` JM Auto.
+> Schemat: szkielet roboczy (analiza rolek Pietrzyka i Persony jeszcze nie zrobiona).
 
 ---
 
-## „Kontrolka check engine ≠ wymiana silnika”
-Cel: DM ze słowem-kluczem | Widz: kierowca starszego auta | Długość: ~32 s | Schemat: mit → prawda → 3 kroki → CTA
-Techniki: Korekta mitu (hook) · Wyjście z twarzą (problem) · Rzadkość informacji (re-hook) · Wzajemność (treść) · Ustępstwo + pytanie otwarte (CTA)
+## „Kontrolka check engine to nie wyrok”
+Klient: JM Auto | Cel: wiadomości prywatne | Widz: kierowca starszego auta | Długość: ~30 s
+Techniki: korekta mitu (hook), wyjście z twarzą i rzadkość informacji (intryga), wzajemność (pointa), ustępstwo (CTA)
+Zgodność z „teraz”: [UZUPEŁNIJ po sprawdzeniu karty klienta]
 
 ### 3 warianty hooka
-1. [korekta mitu] „Świeci ci się check engine? To jeszcze nie znaczy, że silnik do wymiany.” — na ekranie: „CHECK ENGINE ≠ 5000 zł”
-2. [sprzeczność obrazu i słowa] Kuba wyrywa kartkę „DIAGNOSTYKA 300 zł” i mówi: „Zanim komukolwiek zapłacisz — zrób to sam.” — na ekranie: „ZRÓB TO PRZED WARSZTATEM”
-3. [pytanie uruchamiające wyobraźnię] „Ile razy jechałeś z tą pomarańczową lampką i udawałeś, że jej nie ma?” — na ekranie: „TA LAMPKA 👇”
+1. [korekta mitu] „Świeci ci się check engine? To jeszcze nie znaczy, że silnik do wymiany.” / na ekranie: „CHECK ENGINE ≠ 5000 zł”
+2. [sprzeczność obrazu i słowa] Kuba zrywa kartkę „DIAGNOSTYKA” i mówi: „Zanim komukolwiek zapłacisz, sprawdź jedną rzecz.” / na ekranie: „SPRAWDŹ TO NAJPIERW”
+3. [pytanie uruchamiające wyobraźnię] „Ile razy jechałeś z tą pomarańczową lampką i udawałeś, że jej nie ma?” / na ekranie: „TA LAMPKA”
 
 ### Scenariusz
-| # | Czas | Ujęcie | Mówione | Tekst na ekranie | Technika / po co |
-|---|------|--------|---------|------------------|------------------|
-| 1 | 0,0–1,6 s | Zbliżenie: kontrolka na desce, szybki najazd | „Świeci ci się check engine? To jeszcze nie znaczy, że silnik do wymiany.” | CHECK ENGINE ≠ 5000 zł | Korekta mitu — odruch „no właśnie, co to znaczy?” |
-| 2 | 1,6–5,0 s | Kuba do kamery, plan średni, warsztat za plecami | „Większość kierowców wtedy panikuje albo ignoruje. I to normalne — nikt was tego nie uczył.” | PANIKA albo IGNOROWANIE | Wyjście z twarzą — widz nie czuje się głupi |
-| 3 | 5,0–8,5 s | Kuba bliżej, ścisza głos | „Powiem wam, co sprawdzam jako pierwsze, zanim w ogóle podepnę komputer.” | CO SPRAWDZAM NAJPIERW 👇 | Rzadkość informacji — re-hook ok. 1/4 rolki |
-| 4 | 8,5–13 s | B-roll: odkręcanie i dokręcanie korka wlewu paliwa | „Raz: korek paliwa. Źle dokręcony potrafi zapalić kontrolkę. Dokręć do kliknięcia i przejedź parę dni.” | 1. KOREK PALIWA | Wzajemność — konkretna, darmowa wartość |
-| 5 | 13–18 s | B-roll: kontrolka świeci stale vs miga (dwa ujęcia) | „Dwa: świeci czy miga? Świeci — jedź spokojnie do warsztatu. Miga — zjedź i nie jedź dalej.” | ŚWIECI = spokojnie · MIGA = STOP | Rama zysk/strata, czytelny kontrast |
-| 6 | 18–23 s | Zbliżenie: tani czytnik OBD w gnieździe, telefon z kodem błędu | „Trzy: czytnik za [cena] zł pokaże kod błędu. Wpisz go, zanim ktoś zacznie wymieniać części na ślepo.” | 3. KOD BŁĘDU = KONKRET | Autorytet przez kompetencję, nie przez tytuł |
-| 7 | 23–28 s | Kuba do kamery, spokojnie | „Nie każdy musi to robić sam. Jak nie chcesz się w to bawić — napisz do mnie.” | — | Ustępstwo: „nie musisz” → mały krok |
-| 8 | 28–32 s | Kuba wskazuje w dół / na tekst | „Wyślij mi w wiadomości słowo KONTROLKA i markę auta — powiem, od czego zacząć.” | NAPISZ: KONTROLKA ✉️ | Jedno CTA, słowo-klucz, pytanie otwarte |
-
-### CTA
-„Wyślij w DM słowo **KONTROLKA** i markę auta — odpiszę, od czego zacząć.”
+| # | Blok | Czas | Ujęcie | Mówione | Tekst na ekranie | Technika, po co |
+|---|------|------|--------|---------|------------------|-----------------|
+| 1 | HOOK | 0,0–1,6 s | Zbliżenie: kontrolka na desce, szybki najazd | „Świeci ci się check engine? To jeszcze nie znaczy, że silnik do wymiany.” | CHECK ENGINE ≠ 5000 zł | Korekta mitu: odruch „no to co to znaczy?” |
+| 2 | INTRYGA | 1,6–5,0 s | Kuba do kamery, plan średni, warsztat za plecami | „Większość kierowców wtedy panikuje albo udaje, że nic się nie dzieje. I to normalne, nikt was tego nie uczył.” | PANIKA albo UDAWANIE | Wyjście z twarzą: widz nie czuje się głupi |
+| 3 | INTRYGA | 5,0–8,5 s | Kuba bliżej, ścisza głos | „Jest jedna rzecz, po której od razu wiem, czy to pilne.” | PO CZYM POZNAĆ, CZY TO PILNE | Rzadkość informacji, otwarta pętla |
+| 4 | POINTA | 8,5–14 s | B-roll: dwa ujęcia, kontrolka świeci stale i kontrolka miga | „Świeci stale? Spokojnie, umów się do warsztatu. Miga? Zjedź i nie jedź dalej.” | ŚWIECI = SPOKOJNIE · MIGA = STOP | Rama zysk/strata, czytelny kontrast |
+| 5 | POINTA | 14–20 s | Kuba przy aucie, wskazuje korek wlewu | „Zanim zaczniesz się martwić, sprawdź korek paliwa. Źle dokręcony też potrafi zapalić kontrolkę.” | NAJPIERW: KOREK PALIWA | Wzajemność: darmowa, konkretna wartość |
+| 6 | CTA | 20–30 s | Kuba do kamery, spokojnie | „Nie musisz się na tym znać. Wyślij mi wiadomość ze słowem KONTROLKA i marką auta, powiem, od czego zacząć.” | WIADOMOŚĆ: KONTROLKA | Ustępstwo „nie musisz” i jeden mały krok |
 
 ### Opis pod rolkę
-Kontrolka check engine to nie wyrok 🔧 Zapisz, zanim zapali się tobie.
-Masz pytanie o swoje auto? Napisz KONTROLKA w DM.
-#mechanik #checkengine #diagnostykaauto #[miasto] #jmauto
+Kontrolka check engine to nie wyrok. Zapisz, zanim zapali się tobie.
+Masz pytanie o swoje auto? Wyślij wiadomość ze słowem KONTROLKA.
 
 ### Notatki do nagrania
-- Ton spokojnego eksperta, bez straszenia. Zdanie „miga = stop” powiedz wolniej i z pauzą.
-- Ujęcia 4–6 nagraj osobno jako B-roll, głos podłóż w montażu. Cięcie co 2–5 s, napisy obowiązkowe.
-- Bez muzyki „dramatycznej” — lekki podkład, który w ujęciu 5 na chwilę cichnie.
-- Do potwierdzenia przez Kubę: cena czytnika OBD i czy rzeczywiście odpowiada na DM-y w ciągu dnia.
+- Ton spokojnego eksperta, bez straszenia. „Miga? Zjedź” powiedz wolniej, z pauzą przed „nie jedź dalej”.
+- Ujęcia 4 i 5 nagraj jako B-roll, głos podłóż w montażu. Cięcie co 2–5 s, napisy obowiązkowe.
+- Lekki podkład, który w ujęciu 4 na chwilę cichnie.
+- Do potwierdzenia przez Kubę: czy odpowiada na wiadomości w ciągu dnia.

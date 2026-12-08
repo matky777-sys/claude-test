@@ -54,11 +54,11 @@ _Tu trafią rzeczy wspólne dla obu twórców i różnice między nimi:_
 
 Uniwersalna konstrukcja rolki eksperckiej 25–45 s. Używaj jej, dopóki sekcje 2–3 są puste:
 
+Szkielet CTC dla rolki rozmownej: **HOOK → INTRYGA → POINTA → CTA**.
+
 | Blok | Czas | Cel | Montaż |
 |---|---|---|---|
-| HOOK | 0–2 s | zatrzymać kciuk: przerwanie wzorca, konkretna obietnica lub teza „pod prąd” | cięcie ≤1,5 s, tekst na ekranie = hook |
-| KONTEKST / PROBLEM | 2–8 s | „to dotyczy ciebie” — nazwać ból/sytuację widza | 1–2 ujęcia, zbliżenie |
-| RE-HOOK | ~8–10 s | drugi haczyk, zapowiedź nagrody („ale trzeci punkt…”) | zmiana planu |
-| TREŚĆ | 10–30 s | 2–3 punkty / historia / demonstracja; każdy punkt = nowe ujęcie | cięcie co 1,5–3 s, B-roll |
-| DOWÓD | w treści | liczba, wynik klienta, pokaz | ekran / zrzut / przed-po |
-| CTA | ostatnie 3–5 s | jedna prosta akcja | tekst na ekranie + mowa |
+| HOOK | 0–2 s | zatrzymać kciuk: przerwanie wzorca, konkretna obietnica lub teza „pod prąd” | cięcie ≤1,5 s, tekst na ekranie = skrót hooka |
+| INTRYGA | 2–10 s | „to dotyczy ciebie” + otwarta pętla: pytanie, które musi zostać domknięte | 1–3 ujęcia, zbliżenie, zmiana planu przy pętli |
+| POINTA | 10–30 s | domknięcie pętli: 1–3 konkrety, historia, demonstracja, dowód (liczba, przed/po) | cięcie co 1,5–3 s, B-roll |
+| CTA | ostatnie 3–5 s | jedna prosta akcja zgodna z zasadami klienta | tekst na ekranie + mowa |
