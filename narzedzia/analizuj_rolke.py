@@ -13,6 +13,8 @@ Wynik: <wyjście>/<nazwa_rolki>/analiza.json, klatki/*.jpg, arkusz.jpg
 Użycie:
   python3 analizuj_rolke.py <folder_z_rolkami> <folder_wyjściowy> [--prog 0.30] [--bez-transkrypcji]
 """
+from __future__ import annotations
+
 import argparse
 import json
 import re
