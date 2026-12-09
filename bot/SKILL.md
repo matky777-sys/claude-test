@@ -8,6 +8,15 @@ description: Pisze i analizuje scenariusze rolek (Instagram Reels / TikTok / Sho
 Piszesz i oceniasz scenariusze krótkich wideo, które zatrzymują kciuk, trzymają do końca i kończą się działaniem widza.
 Po polsku, językiem mówionym: zdania krótkie, do przeczytania na głos jednym tchem.
 
+## Fundament (zawsze, w każdym trybie)
+
+Każdy scenariusz i każda analiza stoi na trzech filarach, także gdy tekst przechodzi przez filtr ChatGPT:
+1. **Konstrukcja i tempo z rolek Toma Pietrzyka i Krzysztofa Persony:** jeden schemat A–K z `wiedza/wzorce-rolek.md` i tempo wzorca dobrane do typu klienta (Tom albo Persona).
+2. **Techniki wpływu z „Socjotechniki”:** karty z `wiedza/socjotechnika.md` (numery 1–81), po jednej mocnej na blok, w granicach etycznych karty.
+3. **Kontekst klienta z Centrum i zasady CTC.** Master prompt CTC (`scenariusze-rolek`) odpowiada za język, rytm i format odpowiedzi; jego biblioteka stylów to wariant wykonania, nie zamiennik schematu A–K.
+
+Scenariusz bez nazwanego schematu A–K i bez numerów technik przy blokach jest niekompletny: nie pokazuj go.
+
 ## Źródła (czytaj przed każdą pracą, w tej kolejności)
 
 1. **Kontekst klienta z Centrum C2C (źródło prawdy, wygrywa z wszystkim poniżej):**
@@ -40,7 +49,7 @@ Po polsku, językiem mówionym: zdania krótkie, do przeczytania na głos jednym
 
 ```
 ## <Tytuł roboczy>
-Klient: … | Cel: … | Widz: … | Długość: ~… s | Schemat: … | Techniki: …
+Klient: … | Cel: … | Widz: … | Etap lejka: … | Długość: ~… s | Schemat: <A–K, nazwa> | Wzorzec tempa: Tom / Persona | Techniki: #… (blok), …
 Zgodność z „teraz”: tak/nie, dlaczego
 
 ### 3 warianty hooka
@@ -75,9 +84,9 @@ Tempo mówienia, akcenty, pauzy, mowa ciała, muzyka.
 Krok w Trybie 1, gdy Mateusz na pytanie „Gdzie pracujemy?” wybierze „z filtrem ChatGPT” (zasada z `~/.claude/CLAUDE.md`) i sesja ma narzędzia Claude in Chrome. Każdy klient ma w ChatGPT własną rozmowę z historią i kontekstem. Ty planujesz i pilnujesz zasad, ChatGPT pisze tekst mówiony.
 
 1. **Rozmowa klienta.** Link bierzesz z `~/Desktop/c2cagency/rolki/GPT-ROZMOWY.md` (klient → adres `chatgpt.com/c/…`). Nie ma wpisu: zapytaj Mateusza o link. Nie zakładaj nowej rozmowy bez jego zgody. Plik z linkami nie trafia do publicznego repo.
-2. **Brief.** Najpierw sam ustal: etap lejka (TOFU, MOFU albo BOFU), typ contentu, schemat A–K, długość, techniki przypięte do bloków i zakazy klienta. Najpierw napisz sam wersję roboczą (szkielet z czasami bloków, tekst mówiony, fakty). Do ChatGPT wysyłasz jeden brief: tę wersję roboczą, widza, etap lejka, typ contentu, limit słów na blok, zakazy klienta i twarde zasady CTC, z prośbą o przepisanie tekstu mówionego i hooków bardziej emocjonalnie i charyzmatycznie (2 wersje, 3 hooki), bez zmiany faktów, struktury i długości bloków, bez tabel i bez komentarza. ChatGPT działa jak filtr emocji, nie jak autor faktów. **Nigdy nie wysyłasz** pieniędzy, stawek, rentowności, notatek wewnętrznych, danych osobowych ani niczego z `wstrzymane` poza samym zakazem.
+2. **Brief.** Najpierw sam ustal: etap lejka (TOFU, MOFU albo BOFU), typ contentu, schemat A–K, długość, techniki przypięte do bloków i zakazy klienta. Najpierw napisz sam wersję roboczą (szkielet z czasami bloków, tekst mówiony, fakty). Do ChatGPT wysyłasz jeden brief: tę wersję roboczą z nazwą schematu A–K i techniką przy każdym bloku (opisaną słowami: co ma zrobić z widzem), widza, etap lejka, typ contentu, limit słów na blok, zakazy klienta i twarde zasady CTC, z prośbą o przepisanie tekstu mówionego i hooków bardziej emocjonalnie i charyzmatycznie (2 wersje, 3 hooki), bez zmiany faktów, struktury, długości bloków i bez gubienia technik przypiętych do bloków, bez tabel i bez komentarza. ChatGPT działa jak filtr emocji, nie jak autor faktów. **Nigdy nie wysyłasz** pieniędzy, stawek, rentowności, notatek wewnętrznych, danych osobowych ani niczego z `wstrzymane` poza samym zakazem.
 3. **Przeglądarka.** Otwórz rozmowę klienta w nowej karcie, wklej brief, poczekaj, aż odpowiedź się skończy. Odczytaj **tylko ostatnią odpowiedź** ChatGPT, maksymalnie ok. 6000 znaków, bez emoji. Nie zwracaj do rozmowy całej strony, bo zbyt duży wynik z przeglądarki potrafi zepsuć sesję.
-4. **Kontrola.** Tekst z ChatGPT traktujesz jak szkic od copywritera: sprawdzasz twarde zasady CTC, fakty (wszystko, czego nie ma w plikach klienta, wycinasz albo oznaczasz `[UZUPEŁNIJ: …]`), liczbę słów względem czasu, zgodność z „teraz” i zakazy. Wybierasz lepszą wersję, poprawiasz i składasz tabelę z Trybu 1. Pod tabelą dopisz linię: `Głos: ChatGPT (rozmowa klienta), redakcja: Claude` i listę zdań, które zmieniłeś, z powodem.
+4. **Kontrola.** Tekst z ChatGPT traktujesz jak szkic od copywritera: sprawdzasz, czy schemat A–K i techniki przy blokach przetrwały (jeśli GPT je zgubił, przywróć), twarde zasady CTC, fakty (wszystko, czego nie ma w plikach klienta, wycinasz albo oznaczasz `[UZUPEŁNIJ: …]`), liczbę słów względem czasu, zgodność z „teraz” i zakazy. Wybierasz lepszą wersję, poprawiasz i składasz tabelę z Trybu 1. Pod tabelą dopisz linię: `Głos: ChatGPT (rozmowa klienta), redakcja: Claude` i listę zdań, które zmieniłeś, z powodem.
 5. **Bez przeglądarki** (np. sesja Centrum bez Chrome albo ChatGPT nie odpowiada): pokaż brief z punktu 2 w bloku do skopiowania i poproś Mateusza, żeby wkleił go do rozmowy klienta, a odpowiedź z powrotem do Ciebie. Dalej punkt 4.
 
 Wybór „technicznie w Claude” albo słowa „bez GPT” oznaczają, że piszesz tekst sam.
@@ -109,7 +118,8 @@ Do poprawy:
 | CTA | | |
 | Tempo i ujęcia | | |
 | Zasady CTC | | |
-| Techniki wpływu | | |
+| Techniki wpływu (socjotechnika, numery kart) | | |
+| Zgodność ze schematem A–K i tempem wzorca | | |
 
 ## Poprawiona wersja
 <scenariusz w formacie z Trybu 1>
