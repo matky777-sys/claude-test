@@ -12,7 +12,7 @@ bot/
   SKILL.md                  ← instrukcje bota (działa jako Skill w Claude albo prompt projektu)
   wiedza/
     socjotechnika.md        ← karty technik wpływu (gdzie w rolce, jak, granica etyczna)
-    wzorce-rolek.md         ← schematy rolek (uzupełniane po analizie)
+    wzorce-rolek.md         ← 11 schematów rolek (A–K) z analizy 40 rolek
   przyklady/                ← przykładowe scenariusze wygenerowane przez bota
 narzedzia/
   analizuj_rolke.py         ← rozbiór rolki: cięcia, tempo, klatki, transkrypcja
@@ -24,34 +24,10 @@ narzedzia/
 |---|---|
 | Wiedza z „Socjotechniki” → 81 kart technik (rozdz. 2, 3, 5, 6) | ✅ |
 | Narzędzie do rozbioru rolek | ✅ (przetestowane) |
-| Pobranie rolek Pietrzyka i Persony | ⏳ czeka na pliki wideo |
-| Analiza rolek → `wzorce-rolek.md` | ⏳ |
-| Wdrożenie w „centrum C2C” | ⏳ |
+| Pobranie rolek Pietrzyka i Persony | ✅ 20 + 20 |
+| Analiza rolek → `wzorce-rolek.md` | ✅ |
+| Wdrożenie jako skill na komputerze | ✅ (Jarvis w Centrum: w toku) |
 
-## Jak dostarczyć rolki do analizy
+## Dalsza praca
 
-Instagram nie pozwala pobierać materiałów automatycznie z serwera, więc rolki trzeba ściągnąć u siebie:
-
-```bash
-# na swoim komputerze (pip install yt-dlp)
-yt-dlp -o "rolki/pietrzyk/%(upload_date)s_%(id)s.%(ext)s" "<link do rolki>"
-yt-dlp -o "rolki/persona/%(upload_date)s_%(id)s.%(ext)s" "<link do rolki>"
-```
-
-Najlepiej 15–25 rolek od każdego twórcy, z przewagą tych z największą liczbą wyświetleń.
-Do każdej warto dopisać w `rolki/<twórca>/wyswietlenia.txt` linię `nazwa_pliku;wyświetlenia`.
-
-## Analiza
-
-```bash
-python3 narzedzia/analizuj_rolke.py rolki/pietrzyk analizy/pietrzyk
-python3 narzedzia/analizuj_rolke.py rolki/persona  analizy/persona
-```
-
-Transkrypcja wymaga `pip install faster-whisper` i dostępu do huggingface.co (model mowy).
-Bez tego dodaj `--bez-transkrypcji` — cięcia, tempo i klatki liczą się offline.
-
-## Etyka
-
-Przenosimy **konstrukcję** (tempo, budowę, mechanizmy), nie cudze teksty, frazy ani wizerunek.
-Bot nie generuje fałszywych opinii, wyników ani sztucznej niedostępności — szczegóły w `bot/SKILL.md`.
+Zobacz `PRZEKAZANIE.md`.
