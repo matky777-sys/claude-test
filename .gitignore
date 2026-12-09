@@ -2,3 +2,4 @@ rolki/
 analizy/
 *.mp4
 *.mov
+.claude/settings.local.json
