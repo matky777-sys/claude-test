@@ -1,38 +1,31 @@
-# Przekazanie: Scenarzysta C2C → sesja lokalna na Macu
+# Przekazanie: Scenarzysta C2C → sesja w aplikacji Claude (desktop)
 
-Wklej ten plik (albo napisz „przeczytaj PRZEKAZANIE.md i kontynuuj”) w nowej sesji Claude Code na Macu, otwartej w folderze z tym repozytorium.
+Stan na 2026-12-09. Etap budowy bota jest zamknięty: rolki są przeanalizowane, bot działa jako skill. Teraz bot pracuje jako konsultant w sesji na komputerze.
 
-## Cel projektu
-
-Bot do pisania i analizy scenariuszy rolek dla agencji. Łączy:
-1. wzorce rolek dwóch twórców: https://www.instagram.com/tom_pietrzyk/ i https://www.instagram.com/krzysztof_persona/ (tempo cięć, hooki, struktura, CTA, co się powtarza),
-2. techniki wpływu z książki Hadnagy'ego „Socjotechnika” (gotowe: `bot/wiedza/socjotechnika.md`, 81 kart).
-
-Bot ma działać w Centrum C2C jako skill `scenarzysta-c2c` (kopiowanie do `~/.claude/skills/` uzgadnia sesja Centrum).
+Pełne, szczegółowe przekazanie z kontekstem klientów leży **poza repo**, lokalnie: `analizy/PRZEKAZANIE-DESKTOP.md` (folder `analizy/` nie trafia na GitHub). Nowa sesja czyta najpierw tamten plik.
 
 ## Co jest gotowe
 
-| Plik | Co to |
+| Element | Stan |
 |---|---|
-| `bot/SKILL.md` | instrukcje bota: tryb „napisz scenariusz” i tryb „analiza” (format pliku czytany przez Centrum), twarde zasady CTC |
-| `bot/wiedza/socjotechnika.md` | 81 kart technik wpływu, każda z miejscem w rolce i granicą etyczną |
-| `bot/wiedza/wzorce-rolek.md` | karta rozbioru rolki + szkielet roboczy; **sekcje 2–3 do wypełnienia** |
-| `bot/przyklady/` | przykładowy scenariusz (klient fikcyjny) |
-| `narzedzia/analizuj_rolke.py` | rozbiór rolki: cięcia, tempo, klatki, arkusz kontaktowy, transkrypcja (faster-whisper) |
+| Analiza 20 + 20 rolek (Tom Pietrzyk, Krzysztof Persona) | gotowa; surowe dane lokalnie w `rolki/` i `analizy/` |
+| `bot/wiedza/wzorce-rolek.md` | 11 schematów A–K, porównanie twórców, mapa „blok → techniki”, szkielet awaryjny |
+| `bot/wiedza/socjotechnika.md` | 81 kart technik wpływu, numery 1–81 |
+| `bot/SKILL.md` | tryb „napisz scenariusz” (schemat, tempo wg typu klienta, liczenie słów, krok „Głos z ChatGPT”) i tryb „analiza” (format czytany przez Centrum) |
+| `narzedzia/analizuj_rolke.py`, `narzedzia/karty_rozbioru.py` | rozbiór rolek i generowanie kart |
+| Skill zainstalowany w `~/.claude/skills/scenarzysta-c2c/` | kopia folderu `bot/`; po każdej zmianie w `bot/` trzeba ją odświeżyć |
 
-## Co zostało do zrobienia (po kolei)
+## Jak odświeżyć zainstalowany skill po zmianach
 
-1. **Zebrać rolki.** W Chrome (zalogowany Instagram, Claude in Chrome) przejrzeć oba profile, wybrać po ~20 rolek z największą liczbą wyświetleń z ostatnich 12 miesięcy. Zapisać `rolki/<twórca>/lista.csv` (`link;data;wyswietlenia;polubienia;komentarze;opis`).
-2. **Pobrać je:** `yt-dlp --cookies-from-browser chrome -o "rolki/<twórca>/%(upload_date)s_%(id)s.%(ext)s" "<link>"`. Jedna naraz, z przerwami. Folder `rolki/` jest w `.gitignore`, wideo nie trafia do repo.
-3. **Rozebrać:** `pip3 install faster-whisper` i `python3 narzedzia/analizuj_rolke.py rolki/<twórca> analizy/<twórca>` (wymaga ffmpeg: `brew install ffmpeg`).
-4. **Wyciągnąć esencję:** dla każdej rolki obejrzeć `analizy/<twórca>/<rolka>/arkusz.jpg` i przeczytać `analiza.json` (tempo + transkrypcja), wypełnić kartę rozbioru z `wzorce-rolek.md` (sekcja 1).
-5. **Pogrupować:** typy rolek → sekcja 2 (schematy z osią czasu), rzeczy wspólne i różnice twórców → sekcja 3. Zdjąć dopisek „STATUS: do uzupełnienia”.
-6. **Spiąć z socjotechniką:** w każdym schemacie wskazać, które karty z `socjotechnika.md` pasują do którego bloku (HOOK, INTRYGA, POINTA, CTA).
-7. **Test:** napisać 2–3 scenariusze dla prawdziwych klientów z kontekstem z Centrum i jedną analizę w formacie z `SKILL.md`.
+```bash
+git pull
+rsync -a --delete bot/ ~/.claude/skills/scenarzysta-c2c/
+diff -rq bot ~/.claude/skills/scenarzysta-c2c && echo OK
+```
 
 ## Zasady
 
-- Przenosimy konstrukcję, nie cudze teksty, frazy ani wizerunek twórców.
+- Przenosimy konstrukcję rolek, nie cudze teksty, frazy ani wizerunek twórców.
 - Twarde zasady CTC i granice etyczne są w `bot/SKILL.md`.
-- **Repo:** nie wpisywać nazw klientów, zasad konkretnych klientów ani ścieżek z Maca. Kontekst klientów bot czyta z Centrum.
+- **Repo jest publiczne:** żadnych nazw klientów, zasad konkretnych klientów, linków do rozmów ChatGPT ani pieniędzy. Kontekst klientów bot czyta z Centrum.
 - Praca na gałęzi `claude/friendly-einstein-9nqjgq`.

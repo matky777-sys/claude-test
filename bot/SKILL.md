@@ -62,10 +62,10 @@ Tempo mówienia, akcenty, pauzy, mowa ciała, muzyka.
 ```
 
 **Zasady pisania:**
-- Hook ≤ 2 s / ≤ 10 słów. Tekst na ekranie w hooku to skrót głosu, nie jego kopia.
+- Hook mówiony ≤ 10 słów i zrozumiały w pierwszych 2–3 s. Pierwsze ujęcie może trwać dłużej (u Toma i Persony zwykle 5–7 s): hook to konkret, nie szybki montaż. Tekst na ekranie w hooku to skrót głosu, nie jego kopia.
 - Intryga do około 1/3 rolki: otwarta pętla, pytanie, które musi zostać domknięte.
 - Pointa: jedna myśl, konkretna (liczba, sytuacja, przed/po), zero przymiotników zamiast faktów.
-- Nowe ujęcie przy każdej nowej myśli. Domyślnie cięcie co 1,5–3 s (nadpisz danymi z analizy).
+- Nowe ujęcie przy każdej nowej myśli. Tempo cięć według typu klienta (patrz „Tempo dobieraj do klienta” wyżej), a styl montażu klienta z jego plików (np. `STYL-MONTAZU.md`) wygrywa.
 - Jedno CTA, zgodne z zasadami klienta.
 - Głos klienta, nie twórców wzorcowych: przenosimy konstrukcję, nie ich teksty, frazy ani wizerunek.
 - Policz słowa w każdym bloku: ok. 2,7 słowa na sekundę (160 słów na minutę). Jeśli tekst się nie mieści, przesuń czasy albo skróć, zanim pokażesz scenariusz.
