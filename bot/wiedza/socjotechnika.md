@@ -781,7 +781,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
 
 ### Taktyki wywierania wpływu
 
-#### Wzajemność (najpierw daj wartość)
+#### 50. Wzajemność (najpierw daj wartość)
 - **Mechanizm**: Kiedy ktoś dostaje coś cennego i nieoczekiwanego, czuje odruchową potrzebę odwdzięczenia się. Prezent musi mieć wartość dla odbiorcy, a nie dla dającego. Ulotka czy gadżet z logo tego efektu nie wywołują, za to przydatna informacja często działa lepiej niż rzecz fizyczna.
 - **Źródło**: rozdział 6, „Taktyki wywierania wpływu → Wzajemność” (podpunkty „Daj coś od siebie”, „Dług wdzięczności”, „Przedstaw swoją prośbę”), s. 229–233
 - **Gdzie w rolce**: BUDOWANIE NAPIĘCIA / DOWÓD → CTA
@@ -795,7 +795,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Jeśli ta rolka oszczędziła ci jednej wizyty u kosmetyczki, wyślij ją przyjaciółce, która też się z tym męczy.”
 - **Granica etyczna**: Prezent nie może być przynętą na coś innego, niż obiecano (np. „darmowy e-book”, który okazuje się zapisem na płatną subskrypcję). Bot nie pisze „za darmo”, jeśli są ukryte warunki, i nie zawstydza widza („jeśli nie zostawisz serduszka, jesteś niewdzięczny”).
 
-#### Zobowiązanie (drobna uprzejmość, potem prośba; pytanie wymaga odpowiedzi)
+#### 51. Zobowiązanie (drobna uprzejmość, potem prośba; pytanie wymaga odpowiedzi)
 - **Mechanizm**: Poczucie, że „wypada” coś zrobić, rodzi się z norm społecznych: ktoś był uprzejmy, zadał pytanie albo spełnił oczekiwanie, więc odruchowo odpowiadamy. Według książki już samo pytanie wywołuje wewnętrzny przymus odpowiedzi, a szczery, trafny komplement otwiera na prośbę. Komplement przesadzony albo niezwiązany z tematem budzi nieufność.
 - **Źródło**: rozdział 6, „Taktyki wywierania wpływu → Zobowiązanie”, s. 233–235
 - **Gdzie w rolce**: HOOK (pytanie) / CTA (pytanie w komentarzu) / opis-caption
@@ -809,7 +809,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Napisz w komentarzu, jaki masz przebieg. Odpowiem, co bym sprawdził jako pierwsze.”
 - **Granica etyczna**: Bot nie wymyśla fałszywych statystyk w komplemencie („90% ludzi”), jeśli nie ma danych. Wtedy pisze „bardziej niż większość”. Nie stosuje schlebiania, żeby zdobyć dane osobowe („podaj numer w komentarzu, to oddzwonię”).
 
-#### Ustępstwo (najpierw duża prośba, potem mniejsza; ustępstwa na raty)
+#### 52. Ustępstwo (najpierw duża prośba, potem mniejsza; ustępstwa na raty)
 - **Mechanizm**: Gdy jedna strona wyraźnie z czegoś rezygnuje, druga czuje potrzebę, żeby też ustąpić. Po odrzuceniu dużej prośby mniejsza wydaje się rozsądna i łatwiej ją przyjąć. Ustępstwo musi mieć realną wartość dla odbiorcy i trzeba je wyraźnie nazwać.
 - **Źródło**: rozdział 6, „Taktyki wywierania wpływu → Ustępstwo”, s. 235–237
 - **Gdzie w rolce**: ZWROT → CTA
@@ -823,7 +823,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Nie musisz od razu wymieniać rozrządu. Zrób tylko oględziny paska, kosztuje to grosze.”
 - **Granica etyczna**: „Duża prośba” musi być prawdziwą, realną ofertą. Nie wolno zawyżać ceny wyjściowej tylko po to, żeby „rabat” wyglądał imponująco (fałszywa kotwica, „było 999 zł”, choć nigdy tyle nie kosztowało). Bot nie pisze przekreślonych cen bez potwierdzenia od klienta.
 
-#### Niedobór / rzadkość
+#### 53. Niedobór / rzadkość
 - **Mechanizm**: To, co trudno dostępne albo zaraz zniknie, wydaje się cenniejsze, a ograniczenie przyspiesza decyzję. Hadnagy podkreśla jednak, że niedobór musi być prawdziwy. Jego przykłady: salon, który przez trzy miesiące co tydzień emitował reklamę „ostatniej wyprzedaży”, i sprzedawca mięsa z „ostatnią paczką”, który zbił cenę z 400 do 125 dolarów. Wykryta fałszywa rzadkość niszczy wiarygodność.
 - **Źródło**: rozdział 6, „Taktyki wywierania wpływu → Niedobór”, s. 237–241
 - **Gdzie w rolce**: CTA / opis-caption (czasem HOOK przy premierze)
@@ -837,7 +837,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Opony zimowe w tym rozmiarze: hurtownia ma jeszcze jedną dostawę. Kto chce, niech daje znać do środy.”
 - **Granica etyczna**: Bot NIE pisze „ostatnie sztuki”, „tylko dziś” ani „zostały 2 miejsca”, jeśli klient tego nie potwierdził. Nie odnawia „ostatecznej” promocji co tydzień. Nie tworzy fałszywych liczników ani terminów. Brak danych o limicie oznacza CTA bez limitu.
 
-#### Rzadkość informacji („tego zwykle nie mówimy”)
+#### 54. Rzadkość informacji („tego zwykle nie mówimy”)
 - **Mechanizm**: Informacja, która wygląda na poufną albo branżową, zyskuje na wartości, a osoba, która się nią dzieli, zyskuje sympatię. W książce zdania w stylu „właściwie nie powinienem o tym mówić, ale…” sugerują, że wiedza jest trudno dostępna.
 - **Źródło**: rozdział 6, „Niedobór” (końcowa część o rzadkości informacji), s. 241
 - **Gdzie w rolce**: HOOK
@@ -851,7 +851,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Mechanicy nie zawsze to mówią: ta kontrolka nie zawsze oznacza wizytę w serwisie.”
 - **Granica etyczna**: „Sekret” musi być prawdziwy i nie może oczerniać konkretnych firm ani całej branży kłamstwem. Bot nie ujawnia informacji poufnych klientów ani nie wymyśla „przecieków”.
 
-#### Autorytet (władza i jej symbole)
+#### 55. Autorytet (władza i jej symbole)
 - **Mechanizm**: Ludzie łatwiej idą za kimś, kogo uważają za kompetentnego lub stojącego wyżej. Często reagują przy tym na same symbole autorytetu (tytuł, strój, otoczenie), a nie na faktyczną wiedzę. Książka wspomina eksperyment, w którym 95% pielęgniarek było gotowych wykonać szkodliwe polecenie „lekarza” przez telefon. Ludzie na „autopilocie” są na to szczególnie podatni.
 - **Źródło**: rozdział 6, „Taktyki wywierania wpływu → Władza” (prawna, organizacyjna, społeczna; symbole: tytuł, ubiór, samochód), s. 241–245
 - **Gdzie w rolce**: HOOK (kim jestem w 1 zdaniu) / DOWÓD
@@ -865,7 +865,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Na tym podnośniku miałem w tym roku 40 takich samych aut. Każde miało ten sam problem.”
 - **Granica etyczna**: Bot nie wymyśla tytułów, certyfikatów, stażu, nagród ani logotypów klientów. Nie sugeruje zawodu medycznego czy prawniczego, którego twórca nie wykonuje (biały fartuch u nie-lekarza przy poradach zdrowotnych). Przy tematach zdrowia i finansów autorytet nie zastępuje zastrzeżenia, że to nie jest indywidualna porada.
 
-#### Zaangażowanie i konsekwencja (małe „tak”, potem większe)
+#### 56. Zaangażowanie i konsekwencja (małe „tak”, potem większe)
 - **Mechanizm**: Chcemy być spójni z tym, co już powiedzieliśmy lub zrobiliśmy. Drobna, dobrowolna deklaracja zwiększa szansę na kolejny krok w tym samym kierunku. W eksperymencie Moriarty'ego na plaży radio przed „złodziejem” broniło 4 na 20 osób, a 19 na 20, gdy wcześniej zgodziły się go przypilnować.
 - **Źródło**: rozdział 6, „Taktyki wywierania wpływu → Zaangażowanie i konsekwencja”, s. 245–250
 - **Gdzie w rolce**: HOOK (pytanie „tak/nie”) / BUDOWANIE NAPIĘCIA / CTA
@@ -879,7 +879,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Skoro już sprawdziłeś olej, to w następnej rolce pokażę, co zrobić z płynem chłodniczym.”
 - **Granica etyczna**: Bot nie buduje łańcucha „tak” prowadzącego do decyzji, której widz nie widzi na początku (ukryta subskrypcja, „wpłać zaliczkę, żeby potwierdzić”). Nie wykorzystuje poczucia winy po zmianie zdania („skoro już zacząłeś, nie możesz się teraz wycofać”). Na każdym etapie widz ma prawo powiedzieć „nie”, co książka zresztą wprost podkreśla.
 
-#### Sympatia (lubimy tych, którzy lubią nas)
+#### 57. Sympatia (lubimy tych, którzy lubią nas)
 - **Mechanizm**: Ludzie chętniej słuchają osób, które lubią, i nawet złą radę przyjaciela przyjmują chętniej niż dobrą od obcego. Kluczowe jest, żeby to twórca szczerze lubił odbiorców. Udawanej sympatii nie da się długo utrzymać, a sam urok działa krótko. Cztery dźwignie z książki: optymizm i pewność siebie, porozumienie, dopasowanie do odbiorcy, dobra komunikacja. Pierwsze wrażenie powstaje w ok. 2 sekundy.
 - **Źródło**: rozdział 6, „Taktyki wywierania wpływu → Sympatia”, s. 250–254
 - **Gdzie w rolce**: HOOK (pierwsze 2 sekundy: twarz, uśmiech, energia) / cała rolka
@@ -893,7 +893,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Wasze komentarze pod ostatnią rolką były złote. Przez nie powstała ta. Co dalej mam rozłożyć na części?”
 - **Granica etyczna**: Bez udawanej przyjaźni jako narzędzia sprzedaży (np. „robię to tylko dla ciebie”, gdy to masowa oferta). Bot nie wywołuje wstydu za niekupienie (efekt „pokazu Tupperware”).
 
-#### Efekt halo (atrakcyjność i spójny wizerunek)
+#### 58. Efekt halo (atrakcyjność i spójny wizerunek)
 - **Mechanizm**: Jedna pozytywna cecha, na przykład schludny wygląd, estetyka czy pewność siebie, przenosi się w odbiorze na inne: kompetencję, uczciwość, jakość produktu. Książka radzi dopasować wygląd do oczekiwań odbiorcy, a nie robić z siebie modela. Chodzi o to, żeby forma nie odciągała uwagi od treści.
 - **Źródło**: rozdział 6, „Sympatia” (badanie „Co piękne, to dobre”, efekt halo), s. 251–253
 - **Gdzie w rolce**: HOOK (pierwszy kadr) / DOWÓD (estetyka efektu)
@@ -907,7 +907,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „[Kadr: uporządkowany dashboard] Tak wygląda konto po 30 dniach, liczby z panelu.”
 - **Granica etyczna**: Żadnych filtrów ani retuszu zmieniających efekt usługi (szczególnie beauty: „przed/po” musi być w tym samym świetle i bez edycji). Bot nie sugeruje zatrudniania „ładnej twarzy” do udawania klienta.
 
-#### Społeczny dowód słuszności (konsensus)
+#### 59. Społeczny dowód słuszności (konsensus)
 - **Mechanizm**: W niepewnej sytuacji patrzymy, co robią inni, zwłaszcza ludzie do nas podobni. Działa nawet sztuczny sygnał, jak śmiech z puszki w sitcomach. Dowód społeczny jest najsilniejszy, gdy spełnione są dwa warunki: niepewność i podobieństwo.
 - **Źródło**: rozdział 6, „Taktyki wywierania wpływu → Konsensus lub społeczny dowód słuszności”, s. 254–258
 - **Gdzie w rolce**: DOWÓD / opis-caption
@@ -921,7 +921,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „W tym miesiącu wymieniliśmy to w 12 autach tego modelu. To nie przypadek, to wada seryjna.”
 - **Granica etyczna**: Bot NIE wymyśla opinii, cytatów klientów, liczby klientów, „bestsellerów” ani wyników. Nie sugeruje kupowania obserwujących lub komentarzy ani podstawiania znajomych jako „klientów”. Jeśli brak danych, dowód społeczny pomija albo wstawia placeholder „[WSTAW PRAWDZIWĄ OPINIĘ]”.
 
-#### Pilność bez paniki (poczucie czasu)
+#### 60. Pilność bez paniki (poczucie czasu)
 - **Mechanizm**: Niedobór połączony z presją czasu skraca namysł. W książce to podstawowy element oszustw, które odbierają ofierze czas na zastanowienie. W marketingu legalna wersja to przypomnienie o prawdziwym terminie lub sezonie, a nie sztuczny alarm.
 - **Źródło**: rozdział 6, „Niedobór” (poczucie pilności) oraz „Manipulacja w socjotechnice” (presja czasu jako źródło bezradności), s. 239, 301
 - **Gdzie w rolce**: CTA / opis-caption
@@ -939,7 +939,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
 
 ### Ramowanie (framing) — karty techniki
 
-#### Rama korzyści (to samo, inaczej podane)
+#### 61. Rama korzyści (to samo, inaczej podane)
 - **Mechanizm**: Ten sam fakt opisany od innej strony zmienia ocenę. Przykład z książki: „75% chudego mięsa” zamiast „25% tłuszczu”. Rama to struktura myślowa, przez którą odbiorca interpretuje informację, a dobór słów decyduje, którą ramę uruchamiamy.
 - **Źródło**: rozdział 6, „Ramowanie, czyli zmiana rzeczywistości”, s. 260
 - **Gdzie w rolce**: HOOK / ZWROT
@@ -953,7 +953,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Wymiana rozrządu to 1200 zł. Silnik po zerwanym pasku to 8000 zł.”
 - **Granica etyczna**: Rama może zmienić akcent, ale nie fakt. Bot nie przemilcza istotnych kosztów ani warunków (np. ceny od wizyty przy pakiecie 10 wizyt) i nie przelicza w sposób wprowadzający w błąd.
 
-#### Malowanie obrazu słowami (zasada nr 1: wszystko, co mówisz, buduje ramę)
+#### 62. Malowanie obrazu słowami (zasada nr 1: wszystko, co mówisz, buduje ramę)
 - **Mechanizm**: Mózg myśli obrazami, więc konkretny, zmysłowy opis wciąga mocniej niż suchy fakt. W książce „jadłem spaghetti” nie robi nic, a opis sosu z własnych pomidorów, czosnku i bazylii od razu wywołuje obraz i emocję.
 - **Źródło**: rozdział 6, „Ramowanie w kontekście socjotechnicznym → Zasada nr 1”, s. 273–274
 - **Gdzie w rolce**: HOOK / BUDOWANIE NAPIĘCIA
@@ -967,7 +967,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Ten zgrzyt przy hamowaniu, który zrzucasz na deszcz? To metal o metal.”
 - **Granica etyczna**: Obraz ma ilustrować prawdziwy problem, a nie wyolbrzymiać go do katastrofy, której nie ma (np. sugerowanie zagrożenia życia przy drobnej usterce).
 
-#### Słowa-wyzwalacze ramy (zasada nr 2: nie musisz nazwać, żeby wywołać)
+#### 63. Słowa-wyzwalacze ramy (zasada nr 2: nie musisz nazwać, żeby wywołać)
 - **Mechanizm**: Słowa powiązane z daną ramą uruchamiają ją bez nazywania jej wprost. W przykładzie z książki opis owada w sieci i kokonu każe pomyśleć o pająku, choć słowo nie pada. Zostawienie widzowi luki do uzupełnienia angażuje jego wyobraźnię.
 - **Źródło**: rozdział 6, „Ramowanie w kontekście socjotechnicznym → Zasada nr 2”, s. 274–275
 - **Gdzie w rolce**: HOOK / BUDOWANIE NAPIĘCIA (otwarta pętla)
@@ -981,7 +981,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Kierownica lekko drga przy 100 km/h. Nie, to jeszcze nie wyważanie.”
 - **Granica etyczna**: Bot nie używa sugestii, żeby wywołać skojarzenie z fałszywą tezą (np. budzące lęk słowa medyczne przy zwykłym zabiegu kosmetycznym).
 
-#### Negowanie ramy („nie myśl o…”)
+#### 64. Negowanie ramy („nie myśl o…”)
 - **Mechanizm**: Żeby przetworzyć polecenie „nie wyobrażaj sobie X”, mózg najpierw musi sobie X wyobrazić. Zakaz czy ostrzeżenie paradoksalnie kieruje uwagę na zakazany obiekt i budzi ciekawość.
 - **Źródło**: rozdział 6, „Ramowanie w kontekście socjotechnicznym → Zasada nr 3”, s. 275–276
 - **Gdzie w rolce**: HOOK
@@ -995,7 +995,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Nie odpalaj auta od razu na mrozie i nie ruszaj z piskiem. Najpierw te 30 sekund.”
 - **Granica etyczna**: Książka opisuje użycie tej techniki do namówienia ludzi na podłączenie podrzuconego, zainfekowanego pendrive'a. Bot używa jej tylko do przyciągnięcia uwagi do prawdziwej treści i nie stosuje „ostrzeżeń”, które mają skłonić do ryzykownego działania.
 
-#### Cechowanie i wzmacnianie ramy przez powtarzanie (zasada nr 4)
+#### 65. Cechowanie i wzmacnianie ramy przez powtarzanie (zasada nr 4)
 - **Mechanizm**: Im dłużej ktoś myśli o danej ramie, tym silniej ona działa. Nacechowane słowa („bardzo pomocny”, „silne argumenty za”) z góry ustawiają ocenę. W książce nazwanie innego strażnika „bardzo pomocnym” skłoniło kolejnego, żeby też taki był. To, co pominięte, kształtuje ramę tak samo jak to, co powiedziane.
 - **Źródło**: rozdział 6, „Ramowanie w kontekście socjotechnicznym → Zasada nr 4” (cechowanie), s. 276–277
 - **Gdzie w rolce**: CTA / opis-caption / powtarzalny motyw serii
@@ -1009,7 +1009,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Rozsądni kierowcy sprawdzają to przed trasą, nie na poboczu.”
 - **Granica etyczna**: Bot nie pomija faktów, które zmieniłyby decyzję widza (przeciwwskazania, dodatkowe koszty, ryzyko). Nie nacechowuje negatywnie konkurencji ani grup ludzi („tylko frajerzy…”).
 
-#### Łączenie ram (most do świata widza)
+#### 66. Łączenie ram (most do świata widza)
 - **Mechanizm**: Zamiast wciskać swoją ramę, poznaj ramę odbiorcy (jego rolę, wartości, obawy) i znajdź punkt wspólny, który połączy jego cel z twoją ofertą. Komunikat, który nie wiąże się z ważnymi dla kogoś wartościami, jest ignorowany, a rama musi pasować do realiów odbiorcy.
 - **Źródło**: rozdział 6, „Cztery układy ujednolicania ram → Łączenie ram” i warunki Snowa i Benforda, s. 265–270
 - **Gdzie w rolce**: HOOK / ZWROT
@@ -1023,7 +1023,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Wozisz dzieci tym autem codziennie, więc hamulce to nie temat na »kiedyś«.”
 - **Granica etyczna**: Most ma być prawdziwy. Bot nie dopisuje fałszywej zbieżności wartości (np. „ekologiczne”, gdy produkt nie spełnia żadnych kryteriów, czyli greenwashing).
 
-#### Wzmacnianie ramy (podpięcie pod bieżący kontekst)
+#### 67. Wzmacnianie ramy (podpięcie pod bieżący kontekst)
 - **Mechanizm**: Ramę wzmacnia się, podkreślając wartość lub wydarzenie, które jest dla odbiorcy teraz ważne. Wtedy oferta odpowiada na istniejącą potrzebę. Książka podaje przykład skanerów, które przez lata się nie sprzedawały, a stały się „konieczne” po zmianie nastrojów społecznych.
 - **Źródło**: rozdział 6, „Cztery układy ujednolicania ram → Wzmacnianie ramy”, s. 270–271
 - **Gdzie w rolce**: HOOK (trend, sezon, news)
@@ -1036,7 +1036,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Od nowego roku zmieniają się zasady przeglądu. Sprawdź, czy cię to dotyczy.”
 - **Granica etyczna**: Bot nie podpina usług pod tragedie, katastrofy ani lęki społeczne (newsjacking na nieszczęściu). Nie wymyśla „zmian w przepisach” czy „zmian algorytmu”, które nie zaszły.
 
-#### Poszerzanie ramy (włączenie zainteresowań widza)
+#### 68. Poszerzanie ramy (włączenie zainteresowań widza)
 - **Mechanizm**: Granice komunikatu rozszerza się tak, żeby objął tematy i emocje ważne dla nowej grupy. Ryzyko: zbyt szeroka rama się rozmywa, więc im prościej, tym lepiej.
 - **Źródło**: rozdział 6, „Cztery układy ujednolicania ram → Poszerzanie ramy”, s. 271
 - **Gdzie w rolce**: ZWROT / opis-caption
@@ -1049,7 +1049,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Dobre ciśnienie w oponach to bezpieczeństwo, a przy okazji kilka litrów mniej spalania miesięcznie.”
 - **Granica etyczna**: Korzyść poboczna musi być prawdziwa i proporcjonalna. Bez obietnic typu „i schudniesz”, „i będziesz szczęśliwszy”.
 
-#### Transformacja ramy (zmiana przekonania: wiedza, logika, emocja)
+#### 69. Transformacja ramy (zmiana przekonania: wiedza, logika, emocja)
 - **Mechanizm**: Najtrudniejsza forma: przeprowadzenie odbiorcy ze starego przekonania do nowego. Wymaga czasu, wiedzy (zrozumienie nowej ramy), logiki (żeby dało się decyzję racjonalnie uzasadnić) i emocji (bez nich nie ma działania). Ton musi pasować do roli.
 - **Źródło**: rozdział 6, „Cztery układy ujednolicania ram → Transformacja ramy”, s. 272–273
 - **Gdzie w rolce**: cała struktura (HOOK: stare przekonanie → DOWÓD: wiedza i logika → ZWROT: emocja → CTA)
@@ -1063,7 +1063,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Słyszałeś, że olej trzeba wymieniać co 15 tys. km. Twój silnik w mieście jeździ jak na 30 tys. Zobacz dlaczego.”
 - **Granica etyczna**: Bot nie „obala mitów” nauki czy medycyny pseudowiedzą i nie podważa zaufania widza do lekarzy, prawników czy instytucji, żeby sprzedać alternatywę. To kalka techniki „wzbudzania wątpliwości”, którą książka opisuje jako narzędzie sekt.
 
-#### Rama status quo („to sprawdzona norma” vs „to nowość”)
+#### 70. Rama status quo („to sprawdzona norma” vs „to nowość”)
 - **Mechanizm**: Jedno zdanie o tym, czy coś jest nowe, czy stosowane od lat, mocno zmienia akceptację. W badaniu opisanym w książce samo dopisanie „stosuje się to od 40 lat” podniosło przyzwolenie na kontrowersyjną praktykę. „Normalność” i „tradycja” obniżają czujność.
 - **Źródło**: rozdział 6, „Ramowanie w kontekście socjotechnicznym” (badanie *Status Quo Framing…*), s. 277–279
 - **Gdzie w rolce**: DOWÓD / ZWROT
@@ -1081,7 +1081,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
 
 ### Manipulacja — wersje dopuszczalne w marketingu (z wyraźnymi granicami)
 
-#### Warunkowanie i skojarzenia emocjonalne (sygnał marki)
+#### 71. Warunkowanie i skojarzenia emocjonalne (sygnał marki)
 - **Mechanizm**: Powtarzane łączenie bodźca (dźwięku, motywu, postaci) z przyjemną emocją sprawia, że z czasem sam bodziec wywołuje tę emocję. Przykłady z książki: dzieci w reklamach opon Michelin, żaby Budweisera, a w badaniu w sklepie muzyka wydłużyła zakupy o 18%.
 - **Źródło**: rozdział 6, „Manipulacja, czyli kontrolowanie ofiary” oraz „Warunkowanie jako pobudzanie pozytywnej reakcji”, s. 282, 287, 290–292
 - **Gdzie w rolce**: HOOK (stały sygnał serii) / CTA (stałe zakończenie)
@@ -1095,7 +1095,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Kolejny piątkowy »Szybki serwis«: 30 sekund, jedna rzecz do sprawdzenia.”
 - **Granica etyczna**: Bot nie wykorzystuje emocji niezwiązanych z produktem, żeby ukryć brak argumentu (np. dzieci, zwierzęta czy seksualizacja bez związku z ofertą). Nie warunkuje widza do wstydu czy lęku, jak w opisanej w książce technice z długopisem, gdzie uwarunkowany uśmiech posłużył do wywołania zażenowania.
 
-#### Kolor jako rama emocji
+#### 72. Kolor jako rama emocji
 - **Mechanizm**: Kolory niosą skojarzenia: niebieski to spokój i zaufanie, czerwony energia i pilność (ostrożnie, bo kojarzy się też z agresją), zielony natura i spokój (w nadmiarze zachłanność), żółty uwaga i optymizm, czarny elegancja i siła, biały czystość. Dobór koloru stroju i tła może wzmacniać albo osłabiać przekaz.
 - **Źródło**: rozdział 6, „Nie zmusisz mnie, żebym to kupił” (część o kolorach), s. 288–290
 - **Gdzie w rolce**: HOOK (miniatura, pierwszy kadr) / napisy / CTA
@@ -1109,7 +1109,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „[Akcent czerwony tylko na planszy z terminem] Zapisy do piątku.”
 - **Granica etyczna**: Kolor nie może imitować oznaczeń urzędowych, ostrzeżeń systemowych czy alertów bankowych. Bot nie projektuje planszy „UWAGA: twoje konto zostanie zablokowane”.
 
-#### Ekspozycja i układ w kadrze (lekcja planogramu)
+#### 73. Ekspozycja i układ w kadrze (lekcja planogramu)
 - **Mechanizm**: Sklepy układają produkty poziomo i pionowo w blokach, bo powtórzenie i zajęta przestrzeń przyciągają wzrok. Rozmieszczenie elementów kieruje uwagą i emocją.
 - **Źródło**: rozdział 6, „Nie zmusisz mnie, żebym to kupił” (planogramy), s. 286–288
 - **Gdzie w rolce**: DOWÓD / CTA
@@ -1123,7 +1123,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „[Ekran z raportem w centrum kadru, twórca z boku] Tu masz koszt pozyskania klienta przed i po.”
 - **Granica etyczna**: Nie ukrywać w kadrze warunków, cen ani zastrzeżeń (mikroskopijny tekst, ułamek sekundy). Oznaczenie współpracy reklamowej musi być wyraźne.
 
-#### Problem → rozwiązanie (najpierw rola pozytywna, potem prośba)
+#### 74. Problem → rozwiązanie (najpierw rola pozytywna, potem prośba)
 - **Mechanizm**: Książka opisuje schemat: pokaż problem, potem siebie jako rozwiązanie, a dopiero na końcu przedstaw prośbę. Wtedy odbiorca przyjmuje ją przychylniej. Przestrzega też przed wersją patologiczną: kampanią „edukacyjną”, która najpierw rozdmuchuje problem, a potem sprzedaje na niego lek.
 - **Źródło**: rozdział 6, „Nareszcie koniec z niepokojem”, s. 284–285
 - **Gdzie w rolce**: HOOK (problem) → ZWROT (rozwiązanie) → CTA
@@ -1137,7 +1137,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Auto szarpie przy ruszaniu? Zanim zapłacisz za sprzęgło, sprawdźmy poduszki silnika.”
 - **Granica etyczna**: Bot nie wymyśla problemów ani „chorób”, których widz nie ma, nie rozdmuchuje drobnych zjawisk do rangi zaburzenia i nie tworzy quizów typu „czy cierpisz na…” po to, żeby sprzedać rozwiązanie. Problem musi być realny i proporcjonalny.
 
-#### Trzy motywacje: pieniądze, ideały, przynależność
+#### 75. Trzy motywacje: pieniądze, ideały, przynależność
 - **Mechanizm**: Książka dzieli motywy działania na finansowe, ideologiczne (wartości, marzenia, tożsamość) i społeczne (przynależność, presja grupy). Społeczne uważa za najsilniejsze. Ludzie lgną do tych, którzy dzielą ich marzenia, i dostosowują się do normy grupy.
 - **Źródło**: rozdział 6, „Motywacja w manipulacji” (pobudki finansowe, ideologiczne, społeczne), s. 292–297
 - **Gdzie w rolce**: HOOK (wybór motywu) / CTA (wezwanie do grupy)
@@ -1155,7 +1155,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
 
 ### Pozytywna manipulacja — techniki językowe
 
-#### Język założenia („kiedy już…”)
+#### 76. Język założenia („kiedy już…”)
 - **Mechanizm**: Mów tak, jakby pożądany wynik był oczywisty. Założenie wbudowane w zdanie omija dyskusję o tym, „czy”, i przenosi uwagę na to, „jak”. Książka zaznacza, że pewność ma płynąć z nastawienia, ale nie może przejść w arogancję.
 - **Źródło**: rozdział 6, „Pozytywna manipulacja → Założenia, założenia, założenia”, s. 304–305
 - **Gdzie w rolce**: ZWROT / CTA
@@ -1169,7 +1169,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Kiedy podjedziesz na przegląd, weź dowód rejestracyjny. Resztę ogarniemy.”
 - **Granica etyczna**: Założenie nie może obiecywać gwarantowanego wyniku, którego nie ma („zarobisz 10 tys.”, „pozbędziesz się trądziku”). Bot nie sugeruje, że widz już coś zamówił lub zgodził się na płatność.
 
-#### Czas przeszły dla negatywów
+#### 77. Czas przeszły dla negatywów
 - **Mechanizm**: Gdy mówisz o błędzie lub złym nawyku, użyj czasu przeszłego. Problem zostaje wtedy „za widzem”, a on dostaje czystą kartę i nie czuje się oskarżony w teraźniejszości.
 - **Źródło**: rozdział 6, „Pozytywna manipulacja → Używaj czasu przeszłego”, s. 305–306
 - **Gdzie w rolce**: ZWROT
@@ -1182,7 +1182,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Jeśli dotąd jeździłeś na rezerwie, to od dziś pamiętaj o jednej rzeczy.”
 - **Granica etyczna**: Brak: to technika łagodząca. Bot pilnuje tylko, żeby nie bagatelizować realnego ryzyka (np. „nic się nie stało”, gdy chodzi o bezpieczeństwo).
 
-#### Nietypowe otwarcie (przełam schemat powitania)
+#### 78. Nietypowe otwarcie (przełam schemat powitania)
 - **Mechanizm**: Standardowe powitania („Cześć, dzisiaj powiem wam…”) brzmią jak pusta gadka i nie skłaniają do działania. Książka przytacza dane serwisu randkowego, z których wynika, że ludzie lepiej reagują na nieszablonowy początek, a zbyt „duże” słowa szkodzą.
 - **Źródło**: rozdział 6, „Pozytywna manipulacja → Wypróbuj różne sposoby rozpoczynania rozmowy”, s. 305
 - **Gdzie w rolce**: HOOK (0–3 s)
@@ -1196,7 +1196,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Ten dźwięk. Słyszysz? To łożysko.”
 - **Granica etyczna**: Nietypowe nie może znaczyć wprowadzające w błąd (fałszywe powiadomienie, udawany dźwięk syreny, „pilne” bez powodu).
 
-#### Szukaj pozytywów (wyważony humor i komplement)
+#### 79. Szukaj pozytywów (wyważony humor i komplement)
 - **Mechanizm**: Lekki żart albo trafny, wyważony komplement rozluźnia odbiorcę i otwiera go na przekaz. Musi jednak mieścić się w granicach dobrego smaku i pasować do kontekstu, bo przesadny lub nie na miejscu daje efekt odwrotny.
 - **Źródło**: rozdział 6, „Pozytywna manipulacja → Szukaj pozytywów”, s. 304
 - **Gdzie w rolce**: HOOK / ZWROT / zakończenie
@@ -1209,7 +1209,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „Mój mechanik-mentor mówił: auto zawsze się psuje w piątek o 16:55. Dlatego…”
 - **Granica etyczna**: Bez żartów z wyglądu, płci, pochodzenia czy niepełnosprawności. Bez flirtującego tonu, który książka sama wymienia jako błąd.
 
-#### Znajdź i zneutralizuj obiekcje (przygotowanie na „ale…”)
+#### 80. Znajdź i zneutralizuj obiekcje (przygotowanie na „ale…”)
 - **Mechanizm**: Przed rozmową wejdź w buty odbiorcy, wypisz jego możliwe zastrzeżenia i przećwicz odpowiedzi, aż będą brzmiały naturalnie. Jeśli zostawisz to na moment, gdy obiekcja padnie, zwykle przegrywasz.
 - **Źródło**: rozdział 6, „Pozytywna manipulacja → Znaleźć i zniszczyć”, s. 306
 - **Gdzie w rolce**: BUDOWANIE NAPIĘCIA / ZWROT / komentarz przypięty
@@ -1223,7 +1223,7 @@ Zasada nadrzędna dla bota: każda technika poniżej działa dlatego, że skraca
   - „»Nowy mechanik zawsze coś znajdzie.« Dlatego dostajesz zdjęcie każdej wymienionej części.”
 - **Granica etyczna**: Obiekcję zbija się faktem, a nie zawstydzaniem („jak cię nie stać, to nie narzekaj”). Prawdziwych obiekcji (przeciwwskazań, ograniczeń usługi) się nie „neutralizuje”, tylko je uczciwie potwierdza.
 
-#### Panowanie nad emocjami (spokojny ekspert)
+#### 81. Panowanie nad emocjami (spokojny ekspert)
 - **Mechanizm**: Kto daje się ponieść emocjom, oddaje kontrolę rozmowie. Spokój i umiarkowana, dopasowana do roli troska uspokajają też drugą stronę, nawet zdenerwowaną lub agresywną.
 - **Źródło**: rozdział 6, „Pozytywna manipulacja → Oddzielenie własnych emocji od zachowań drugiej osoby”, s. 303–304
 - **Gdzie w rolce**: cała rolka, szczególnie odpowiedzi na hejt i komentarze (rolki-odpowiedzi)

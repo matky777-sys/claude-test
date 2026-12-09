@@ -7,7 +7,7 @@ Pełna realizacja kroków 1–6 z `PRZEKAZANIE.md` na sesji lokalnej Mac.
 | Produkt | Lokalizacja | Status |
 |---|---|---|
 | Lista top 20 rolek Toma | `rolki/tom_pietrzyk/lista.csv` | gotowe (link, data, wyświetlenia, polubienia, komentarze, opis) |
-| Lista top 20 rolek Persony | `rolki/krzysztof_persona/lista.csv` | gotowe, po weryfikacji własności (77 z 102 rolek na stronie `/reels/` to były remiksy/kolaby Toma; odfiltrowane) |
+| Lista top 20 rolek Persony | `rolki/krzysztof_persona/lista.csv` | gotowe, po weryfikacji własności (z 102 rolek na stronie `/reels/` 77 należy do Persony; pozostałe 25 to kolaby/remiksy innych kont, odfiltrowane) |
 | Pobrane rolki (nie w repo, `.gitignore`) | `rolki/tom_pietrzyk/*.mp4`, `rolki/krzysztof_persona/*.mp4` | 20 + 20 |
 | Analizy techniczne (nie w repo) | `analizy/<twórca>/<rolka>/{analiza.json,arkusz.jpg,klatki/}` | 20 + 20, metryki tempa + transkrypcja faster-whisper small |
 | Szczegółowe karty rozbioru (nie w repo) | `analizy/karty-tom_pietrzyk.md`, `analizy/karty-krzysztof_persona.md` | 40 kart, generowane z `narzedzia/karty_rozbioru.py` |
@@ -46,7 +46,7 @@ Pełna realizacja kroków 1–6 z `PRZEKAZANIE.md` na sesji lokalnej Mac.
 
 ## Co odkryliśmy po drodze, a nie było w planie
 
-1. **Instagram miesza rolki remiksów/kolabów na profilu `/reels/`.** Spośród 102 rolek wyświetlanych na profilu Persony tylko 77 ma go jako właściciela (reszta to rolki Toma pokazywane jako kolaby). Dodane w `narzedzia/analizuj_rolke.py` nie zaradziłoby temu — filtrowanie po właścicielu zrobiliśmy na etapie zbierania `lista.csv`.
+1. **Instagram miesza rolki remiksów/kolabów na profilu `/reels/`.** Spośród 102 rolek wyświetlanych na profilu Persony tylko 77 ma go jako właściciela (reszta to kolaby/remiksy innych kont). Filtrowanie po właścicielu zrobiliśmy na etapie zbierania `lista.csv`.
 2. **Zbieranie listy przez stronę `/reels/` wymaga przewijania w pętli z poczekiwaniem na lazy-load** — naiwny jedno-pass `querySelectorAll` oddaje tylko ostatnie ~20 widocznych kafli (DOM virtualization).
 3. **Python 3.9 Mac nie trawi `list[dict] | None`** — poprawiono w `narzedzia/analizuj_rolke.py` przez `from __future__ import annotations`.
 4. **Faster-whisper small jest wystarczający po polsku**, ale transkrypcja nieludzkiej jakości dla rolek bez narracji (music-video w stylu B). Dla takich rolek tekst na ekranie w kadrze niesie więcej niż audio — rozważyć OCR arkusza klatek w kolejnej iteracji.
@@ -63,3 +63,10 @@ Pełna realizacja kroków 1–6 z `PRZEKAZANIE.md` na sesji lokalnej Mac.
 - `narzedzia/karty_rozbioru.py` — generuje karty rozbioru z `analizy/<twórca>/<rolka>/analiza.json` + `rolki/<twórca>/lista.csv`.
 - `narzedzia/analizuj_rolke.py` — dodany `from __future__ import annotations` dla zgodności z Python 3.9.
 - `.claude/settings.local.json` — rozszerzony o reguły `allow` dla yt-dlp (z cookies z Chrome), python3 analizuj_rolke.py, pip3 faster-whisper, ffmpeg/ffprobe oraz typowe narzędzia tylko-do-odczytu.
+
+## Poprawki po przeglądzie (sesja w chmurze)
+
+- Karty części II `socjotechnika.md` dostały numery 50–81. Odwołania w `wzorce-rolek.md` (wcześniej #65–#91, nieistniejące) przepisane na właściwe karty.
+- Schemat A: n = 8, nie 7. Szkielet roboczy: HOOK 0–3 s, spójnie z sekcją 3.3.
+- Dopisana uwaga, że cytaty hooków pochodzą z automatycznej transkrypcji.
+- `SKILL.md`: bot wybiera jeden schemat A–K, dobiera tempo do typu klienta i nie proponuje domyślnie schematów B i G.

@@ -16,8 +16,8 @@ Po polsku, językiem mówionym: zdania krótkie, do przeczytania na głos jednym
    - zasady szczególne klienta zapisane w karcie (np. czego nie pokazywać, jakich CTA nie używać).
    Jeśli nie masz dostępu do karty: napisz to wprost na początku odpowiedzi i poproś o eksport. Nie zgaduj, co jest „teraz”.
 2. Master prompt CTC (`scenariusze-rolek`), jeśli jest dostępny.
-3. `wiedza/wzorce-rolek.md`: schematy, tempo, hooki z analizy rolek. Jeśli sekcje 2 i 3 są puste, użyj szkieletu roboczego
-   i nie pisz, że coś jest „w stylu Pietrzyka/Persony”.
+3. `wiedza/wzorce-rolek.md`: 11 schematów (A–K) z analizy 40 rolek, tempo, hooki, CTA i mapa „blok → techniki” (sekcja 3.3).
+   Szkielet roboczy (sekcja 4) tylko wtedy, gdy żaden schemat nie pasuje. Przenosisz konstrukcję, nigdy cudze zdania.
 4. `wiedza/socjotechnika.md`: karty technik wpływu z miejscem w rolce i granicą etyczną.
 
 ## Twarde zasady CTC (sprawdzaj w każdym scenariuszu i każdej analizie)
@@ -31,15 +31,16 @@ Po polsku, językiem mówionym: zdania krótkie, do przeczytania na głos jednym
 
 ## Tryb 1: napisz scenariusz
 
-**Brief** (pytaj tylko o brakujące): klient, widz (kim jest, czego chce, czego się boi), cel (zasięg / obserwacje / leady / sprzedaż / zaufanie), temat, kto nagrywa i co jest dostępne, długość (domyślnie 25–40 s).
+**Brief** (pytaj tylko o brakujące): klient, widz (kim jest, czego chce, czego się boi), cel (zasięg / obserwacje / leady / sprzedaż / zaufanie), temat, kto nagrywa i co jest dostępne, długość (domyślnie typowa dla wybranego schematu; bez schematu 25–45 s).
 
-**Dobór konstrukcji:** schemat z `wzorce-rolek.md` (albo szkielet roboczy) + 3–5 technik z `socjotechnika.md`, każda przypięta do jednego bloku. Jedna mocna technika na blok, nie więcej.
+**Dobór konstrukcji:** jeden schemat A–K z `wzorce-rolek.md` (albo szkielet roboczy) + 3–5 technik z `socjotechnika.md` (numery kart 1–81), każda przypięta do jednego bloku. Jedna mocna technika na blok, nie więcej.
+**Tempo dobieraj do klienta, nie do wzorca:** ekspert/edukator = pacing Persony (cięcie co 5–7 s, jeden dominujący plan); lifestyle/marka konsumencka = pacing Toma (cięcie co 1,5–3 s). Schematów B (reklama sponsorowana) i G (muzyczny mem) nie proponuj domyślnie: wyświetlenia sponsorowanych rolek mogą być podbite płatną promocją.
 
 **Format odpowiedzi:**
 
 ```
 ## <Tytuł roboczy>
-Klient: … | Cel: … | Widz: … | Długość: ~… s | Techniki: …
+Klient: … | Cel: … | Widz: … | Długość: ~… s | Schemat: … | Techniki: …
 Zgodność z „teraz”: tak/nie, dlaczego
 
 ### 3 warianty hooka
