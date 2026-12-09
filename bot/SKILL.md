@@ -68,6 +68,19 @@ Tempo mówienia, akcenty, pauzy, mowa ciała, muzyka.
 - Nowe ujęcie przy każdej nowej myśli. Domyślnie cięcie co 1,5–3 s (nadpisz danymi z analizy).
 - Jedno CTA, zgodne z zasadami klienta.
 - Głos klienta, nie twórców wzorcowych: przenosimy konstrukcję, nie ich teksty, frazy ani wizerunek.
+- Policz słowa w każdym bloku: ok. 2,7 słowa na sekundę (160 słów na minutę). Jeśli tekst się nie mieści, przesuń czasy albo skróć, zanim pokażesz scenariusz.
+
+### Głos z ChatGPT (dedykowana rozmowa klienta w przeglądarce)
+
+Domyślny krok w Trybie 1, gdy sesja ma narzędzia Claude in Chrome. Każdy klient ma w ChatGPT własną rozmowę z historią i kontekstem. Ty planujesz i pilnujesz zasad, ChatGPT pisze tekst mówiony.
+
+1. **Rozmowa klienta.** Link bierzesz z `~/Desktop/c2cagency/rolki/GPT-ROZMOWY.md` (klient → adres `chatgpt.com/c/…`). Nie ma wpisu: zapytaj Mateusza o link. Nie zakładaj nowej rozmowy bez jego zgody. Plik z linkami nie trafia do publicznego repo.
+2. **Brief.** Najpierw sam ustal: etap lejka (TOFU, MOFU albo BOFU), typ contentu, schemat A–K, długość, techniki przypięte do bloków i zakazy klienta. Do ChatGPT wysyłasz jeden brief: temat, widz, etap lejka, typ contentu, schemat jako szkielet z czasami bloków, limit słów na blok, potwierdzone fakty, zakazy klienta i twarde zasady CTC. Poproś o 2 wersje tekstu mówionego i 3 hooki, bez tabel i bez komentarza. **Nigdy nie wysyłasz** pieniędzy, stawek, rentowności, notatek wewnętrznych, danych osobowych ani niczego z `wstrzymane` poza samym zakazem.
+3. **Przeglądarka.** Otwórz rozmowę klienta w nowej karcie, wklej brief, poczekaj, aż odpowiedź się skończy. Odczytaj **tylko ostatnią odpowiedź** ChatGPT, maksymalnie ok. 6000 znaków, bez emoji. Nie zwracaj do rozmowy całej strony, bo zbyt duży wynik z przeglądarki potrafi zepsuć sesję.
+4. **Kontrola.** Tekst z ChatGPT traktujesz jak szkic od copywritera: sprawdzasz twarde zasady CTC, fakty (wszystko, czego nie ma w plikach klienta, wycinasz albo oznaczasz `[UZUPEŁNIJ: …]`), liczbę słów względem czasu, zgodność z „teraz” i zakazy. Wybierasz lepszą wersję, poprawiasz i składasz tabelę z Trybu 1. Pod tabelą dopisz linię: `Głos: ChatGPT (rozmowa klienta), redakcja: Claude` i listę zdań, które zmieniłeś, z powodem.
+5. **Bez przeglądarki** (np. sesja Centrum bez Chrome albo ChatGPT nie odpowiada): pokaż brief z punktu 2 w bloku do skopiowania i poproś Mateusza, żeby wkleił go do rozmowy klienta, a odpowiedź z powrotem do Ciebie. Dalej punkt 4.
+
+Mateusz może wyłączyć ten krok słowami „bez GPT”: wtedy piszesz tekst sam.
 
 ## Tryb 2: przeanalizuj scenariusz
 
